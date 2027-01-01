@@ -1,0 +1,14 @@
+{
+  "productName": "Sentry Launcher",
+  "version": "0.2.2",
+  "identifier": "id.rimba.launcher",
+  "build": { "frontendDist": "ui" },
+  "app": {
+    "withGlobalTauri": true,
+    "windows": [
+      { "title": "Sentry Launcher", "width": 1280, "height": 820, "minWidth": 760, "minHeight": 540, "center": true, "backgroundColor": "#111116" }
+    ],
+    "security": { "csp": "default-src 'self'; connect-src ipc: http://ipc.localhost https://api.modrinth.com https://piston-meta.mojang.com; img-src 'self' data: blob: https://cdn.modrinth.com https://cdn-raw.modrinth.com; style-src 'self' 'unsafe-inline'; font-src 'self' data:; script-src 'self'; object-src 'none'; base-uri 'none'; frame-src 'none'" }
+  },
+  "bundle": { "active": false, "icon": ["icons/icon.ico"] }
+}

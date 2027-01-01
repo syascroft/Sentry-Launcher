@@ -1,0 +1,13 @@
+/target/
+/gen/
+/.taste-skill/
+/.playwright-cli/
+/qa/
+/node_modules/
+/*.exe
+*.zip
+*.pfx
+*.pem
+*.key
+.env
+.env.*
